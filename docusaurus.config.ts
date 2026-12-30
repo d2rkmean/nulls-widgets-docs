@@ -74,9 +74,15 @@ const config: Config = {
         },
         {
           type: 'doc',
+          docId: 'helper-lib',
+          position: 'left',
+          label: 'Хелпер NW',
+        },
+        {
+          type: 'doc',
           docId: 'native-ui/catalog',
           position: 'left',
-          label: 'sc/ui.sc (11)',
+          label: 'sc/ui.sc (18)',
         },
         {
           type: 'doc',
@@ -100,6 +106,10 @@ const config: Config = {
             {
               label: 'Введение',
               to: '/docs/intro',
+            },
+            {
+              label: 'Хелпер NW',
+              to: '/docs/helper-lib',
             },
             {
               label: 'Установка и координаты',

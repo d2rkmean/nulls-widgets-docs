@@ -50,12 +50,9 @@ sidebar_label: nw_avatar
 
 ### `animations`
 
-| Состояние (`animation`) | `start` | `end` |
-|---|---|---|
-| `blue` | `"blue"` | `"blue"` |
-| `gold` | `"gold"` | `"gold"` |
-| `purple` | `"purple"` | `"purple"` |
-| `red` | `"red"` | `"red"` |
+По умолчанию (`default_animation`): `blue`.
+
+Доступные значения: `blue`, `gold`, `purple`, `red`, `blue_sm`, `gold_sm`, `purple_sm`, `red_sm`, `blue_lg`, `gold_lg`, `purple_lg`, `red_lg`.
 
 ## Превью
 

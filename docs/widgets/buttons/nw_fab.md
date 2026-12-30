@@ -50,12 +50,9 @@ sidebar_label: nw_fab
 
 ### `animations`
 
-| Состояние (`animation`) | `start` | `end` |
-|---|---|---|
-| `green` | `"green"` | `"green"` |
-| `yellow` | `"yellow"` | `"yellow"` |
-| `blue` | `"blue"` | `"blue"` |
-| `red` | `"red"` | `"red"` |
+По умолчанию (`default_animation`): `green`.
+
+Доступные значения: `green`, `yellow`, `blue`, `red`, `green_sm`, `yellow_sm`, `blue_sm`, `red_sm`, `green_lg`, `yellow_lg`, `blue_lg`, `red_lg`.
 
 ## Превью
 

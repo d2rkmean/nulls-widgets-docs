@@ -50,14 +50,9 @@ sidebar_label: nw_elevated_button
 
 ### `animations`
 
-| Состояние (`animation`) | `start` | `end` |
-|---|---|---|
-| `blue` | `"blue"` | `"blue"` |
-| `green` | `"green"` | `"green"` |
-| `yellow` | `"yellow"` | `"yellow"` |
-| `red` | `"red"` | `"red"` |
-| `purple` | `"purple"` | `"purple"` |
-| `disabled` | `"disabled"` | `"disabled"` |
+По умолчанию (`default_animation`): `blue`.
+
+Доступные значения: `blue`, `green`, `yellow`, `red`, `purple`, `disabled`, `blue_sm`, `green_sm`, `yellow_sm`, `red_sm`, `purple_sm`, `disabled_sm`, `blue_lg`, `green_lg`, `yellow_lg`, `red_lg`, `purple_lg`, `disabled_lg`.
 
 ## Превью
 

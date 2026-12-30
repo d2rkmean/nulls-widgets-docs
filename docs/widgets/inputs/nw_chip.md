@@ -50,11 +50,9 @@ sidebar_label: nw_chip
 
 ### `animations`
 
-| Состояние (`animation`) | `start` | `end` |
-|---|---|---|
-| `idle` | `"idle"` | `"idle"` |
-| `selected` | `"selected"` | `"selected"` |
-| `gold` | `"gold"` | `"gold"` |
+По умолчанию (`default_animation`): `idle`.
+
+Доступные значения: `idle`, `selected`, `gold`, `idle_sm`, `selected_sm`, `gold_sm`, `idle_lg`, `selected_lg`, `gold_lg`.
 
 ## Превью
 

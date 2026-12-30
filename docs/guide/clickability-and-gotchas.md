@@ -35,7 +35,7 @@ server.customInputListeners:add(inputCb)
 | Все эмодзи `nw_emoji_*` | `self` | `self = { binding = "self" }` |
 
 :::warning `interactive = [""]` обязателен
-Без строки `interactive = [""]` в `.ui` клиент игнорирует клики по элементам в `sc/sprays_68.sc`. В NullsWidgets это поле добавлено **в каждый из 89 `.ui`-файлов**.
+Без строки `interactive = [""]` в `.ui` клиент игнорирует клики по элементам в `sc/sprays_68.sc`. В NullsWidgets это поле добавлено **в каждый из 96 `.ui`-файлов**.
 :::
 
 ## 2. Обязательный `animation` у многокадровых клипов

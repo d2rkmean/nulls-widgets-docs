@@ -49,7 +49,9 @@ sidebar_label: nw_dialog
 
 ### `animations`
 
-Анимаций нет — поле `animation` в `updateUIItem` можно не передавать.
+По умолчанию (`default_animation`): `md`.
+
+Доступные значения: `md`, `sm`, `lg`, `xl`.
 
 ## Превью
 

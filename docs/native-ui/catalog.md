@@ -7,7 +7,7 @@ sidebar_position: 1
 
 # Нативные элементы из `sc/ui.sc` (`nw_ui_*`)
 
-Помимо 30 виджетов в стиле `ui.sc`, пакет **NullsWidgets** включает **11** прямых ссылок на экспортированные клипы самого `sc/ui.sc` (`sc_file_source = "ClientFile"`).
+Помимо 30 виджетов в стиле `ui.sc`, пакет **NullsWidgets** включает **18** прямых ссылок на экспортированные клипы самого `sc/ui.sc` (`sc_file_source = "ClientFile"`).
 
 Для модальных окон рекомендуется использовать `nw_dialog` из основного набора.
 
@@ -17,17 +17,24 @@ sidebar_position: 1
 
 | `tomlId` | `export_name` в `sc/ui.sc` | `bindings` | `buttons` | `animations` |
 |---|---|---|---|---|
-| `nw_ui_switch_item` | `privacy_switch_item` | `txt`, `self` | `button` | `enable`, `disable` |
 | `nw_ui_button_try` | `button_try_item` | `txt`, `self` | `button` | — |
-| `nw_ui_wishlist` | `button_wishlist` | `self` | `button` | `false`, `true` |
-| `nw_ui_loading` | `loading` | `self` | `button` | — |
-| `nw_ui_divider` | `band_divider_new` | `txt`, `self` | `button` | — |
 | `nw_ui_checkmark` | `skin_checkmark` | `self` | `button` | — |
-| `nw_ui_icon_coin` | `icon_resource_coin` | `self` | `button` | — |
-| `nw_ui_icon_gem` | `icon_resource_gem` | `self` | `button` | — |
-| `nw_ui_icon_trophy` | `icon_resource_trophy` | `self` | `button` | — |
+| `nw_ui_divider` | `band_divider_new` | `txt`, `self` | `button` | — |
 | `nw_ui_icon_bling` | `icon_resource_cosmetic_coins` | `self` | `button` | — |
+| `nw_ui_icon_clubcoin` | `icon_resource_clubcoin` | `self` | `button` | — |
+| `nw_ui_icon_coin` | `icon_resource_coin` | `self` | `button` | — |
+| `nw_ui_icon_credits` | `icon_resource_recruit_token` | `self` | `button` | — |
+| `nw_ui_icon_firstwin` | `icon_resource_firstwin` | `self` | `button` | — |
+| `nw_ui_icon_gem` | `icon_resource_gem` | `self` | `button` | — |
+| `nw_ui_icon_key` | `icon_resource_key` | `self` | `button` | — |
 | `nw_ui_icon_powerpoints` | `icon_resource_powerpoints` | `self` | `button` | — |
+| `nw_ui_icon_random_reward` | `icon_resource_random_reward` | `self` | `button` | — |
+| `nw_ui_icon_season_trophy` | `icon_resource_season_trophy` | `self` | `button` | — |
+| `nw_ui_icon_starpt` | `icon_resource_starpt` | `self` | `button` | — |
+| `nw_ui_icon_trophy` | `icon_resource_trophy` | `self` | `button` | — |
+| `nw_ui_loading` | `loading` | `self` | `button` | — |
+| `nw_ui_switch_item` | `privacy_switch_item` | `txt`, `self` | `button` | `enable`, `disable` |
+| `nw_ui_wishlist` | `button_wishlist` | `self` | `button` | `false`, `true` |
 
 ## Примеры использования
 

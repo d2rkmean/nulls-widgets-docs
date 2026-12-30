@@ -50,11 +50,9 @@ sidebar_label: nw_outlined_button
 
 ### `animations`
 
-| Состояние (`animation`) | `start` | `end` |
-|---|---|---|
-| `blue` | `"blue"` | `"blue"` |
-| `yellow` | `"yellow"` | `"yellow"` |
-| `disabled` | `"disabled"` | `"disabled"` |
+По умолчанию (`default_animation`): `blue`.
+
+Доступные значения: `blue`, `yellow`, `disabled`, `blue_sm`, `yellow_sm`, `disabled_sm`, `blue_lg`, `yellow_lg`, `disabled_lg`.
 
 ## Превью
 

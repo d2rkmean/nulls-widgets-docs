@@ -48,7 +48,9 @@ sidebar_label: nw_app_bar
 
 ### `animations`
 
-Анимаций нет — поле `animation` в `updateUIItem` можно не передавать.
+По умолчанию (`default_animation`): `md`.
+
+Доступные значения: `md`, `sm`, `lg`, `xl`.
 
 ## Превью
 

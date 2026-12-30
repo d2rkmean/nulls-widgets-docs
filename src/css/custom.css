@@ -1,0 +1,171 @@
+/* Brawl Stars–inspired palette for NullsWidgets */
+:root {
+  --ifm-color-primary: #1a7fe8;
+  --ifm-color-primary-dark: #1471d1;
+  --ifm-color-primary-darker: #126ac6;
+  --ifm-color-primary-darkest: #0f57a3;
+  --ifm-color-primary-light: #358eea;
+  --ifm-color-primary-lighter: #4396ec;
+  --ifm-color-primary-lightest: #6badef;
+  --ifm-code-font-size: 92%;
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 127, 232, 0.12);
+
+  --nw-blue: #2390ff;
+  --nw-yellow: #ffca28;
+  --nw-green: #2ecc71;
+  --nw-red: #ff5252;
+  --nw-purple: #a855f7;
+  --nw-surface: #f4f7fc;
+  --nw-surface-elevated: #ffffff;
+  --nw-border: #d5dfef;
+  --nw-muted: #4b5d7a;
+  --nw-shadow-lip: 0 4px 0 rgba(16, 26, 48, 0.18);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #3ea6ff;
+  --ifm-color-primary-dark: #2098ff;
+  --ifm-color-primary-darker: #1191ff;
+  --ifm-color-primary-darkest: #0077de;
+  --ifm-color-primary-light: #5cb4ff;
+  --ifm-color-primary-lighter: #6bbbff;
+  --ifm-color-primary-lightest: #99d0ff;
+
+  --ifm-background-color: #0e1424;
+  --ifm-background-surface-color: #161f36;
+  --ifm-navbar-background-color: #0b101d;
+  --ifm-footer-background-color: #090d18;
+  --ifm-toc-border-color: #233152;
+  --ifm-hr-border-color: #233152;
+  --ifm-color-emphasis-200: #233152;
+  --ifm-color-emphasis-300: #2e4069;
+  --ifm-table-border-color: #233152;
+  --ifm-table-stripe-background: rgba(255, 255, 255, 0.025);
+  --ifm-card-background-color: #161f36;
+  --docusaurus-highlighted-code-line-bg: rgba(62, 166, 255, 0.18);
+
+  --nw-surface: #141c31;
+  --nw-surface-elevated: #1b2642;
+  --nw-border: #2a3a61;
+  --nw-muted: #9eb0d1;
+  --nw-shadow-lip: 0 4px 0 rgba(5, 8, 16, 0.65);
+}
+
+.navbar {
+  border-bottom: 2px solid var(--nw-border);
+}
+
+.navbar__title {
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.footer--dark {
+  border-top: 2px solid var(--nw-border);
+}
+
+/* Preview cards on widget pages */
+.nw-preview-box {
+  background: var(--nw-surface);
+  border: 2px solid var(--nw-border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin: 1rem 0 1.25rem;
+  box-shadow: var(--nw-shadow-lip);
+  text-align: center;
+}
+
+.nw-preview-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #0a0e19;
+  padding: 0.75rem;
+  border: 1px solid var(--nw-border);
+}
+
+.nw-preview-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.nw-preview-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nw-preview-caption {
+  font-size: 0.85rem;
+  color: var(--nw-muted);
+  margin-top: 0.65rem;
+}
+
+/* Subtle pill tags for contract summaries */
+.nw-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.nw-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: 1px solid var(--nw-border);
+  background: var(--nw-surface-elevated);
+}
+
+.nw-pill--blue {
+  border-color: rgba(62, 166, 255, 0.5);
+  color: #5cb4ff;
+}
+
+.nw-pill--yellow {
+  border-color: rgba(255, 202, 40, 0.5);
+  color: #ffca28;
+}
+
+.nw-pill--green {
+  border-color: rgba(46, 204, 113, 0.5);
+  color: #2ecc71;
+}
+
+[data-theme='light'] .nw-pill--blue {
+  color: #0e63bd;
+}
+
+[data-theme='light'] .nw-pill--yellow {
+  color: #9e7300;
+}
+
+[data-theme='light'] .nw-pill--green {
+  color: #177b41;
+}
+
+/* Nicer horizontal code blocks & tables */
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .markdown table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist) {
+  font-weight: 700;
+}

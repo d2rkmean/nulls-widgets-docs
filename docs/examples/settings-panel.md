@@ -70,11 +70,11 @@ local function renderSettings()
     event("updateUIItem", {
         id = 101,
         tomlId = "nw_card",
-        x = 295.0,
-        y = 225.0,
+        x = 305.0,
+        y = 220.0,
         texts = {
             { binding = "title_txt", text = "General" },
-            { binding = "subtitle_txt", text = "Switches & Checks" },
+            { binding = "subtitle_txt", text = "" },
             { binding = "body_txt", text = "" },
         },
     })
@@ -82,8 +82,8 @@ local function renderSettings()
     event("updateUIItem", {
         id = 102,
         tomlId = "nw_switch",
-        x = 295.0,
-        y = 205.0,
+        x = 310.0,
+        y = 218.0,
         animation = CFG.autoAim and "on" or "off",
         texts = { { binding = "label", text = CFG.autoAim and "Aim: ON" or "Aim: OFF" } },
         buttons = { { binding = "button", client_input_value = BTN.SW_AIM } },
@@ -92,8 +92,8 @@ local function renderSettings()
     event("updateUIItem", {
         id = 103,
         tomlId = "nw_checkbox",
-        x = 295.0,
-        y = 250.0,
+        x = 310.0,
+        y = 264.0,
         animation = CFG.sfx and "checked" or "unchecked",
         texts = { { binding = "label", text = "Sound FX" } },
         buttons = { { binding = "button", client_input_value = BTN.CB_SFX } },
@@ -102,8 +102,8 @@ local function renderSettings()
     event("updateUIItem", {
         id = 104,
         tomlId = "nw_checkbox",
-        x = 295.0,
-        y = 292.0,
+        x = 310.0,
+        y = 324.0,
         animation = CFG.toasts and "checked" or "unchecked",
         texts = { { binding = "label", text = "Toasts" } },
         buttons = { { binding = "button", client_input_value = BTN.CB_TOAST } },
@@ -115,7 +115,7 @@ local function renderSettings()
             id = 110 + i,
             tomlId = "nw_radio",
             x = 760.0,
-            y = 172.0 + (i - 1) * 48.0,
+            y = 172.0 + (i - 1) * 50.0,
             animation = (CFG.quality == i) and "selected" or "unselected",
             texts = { { binding = "label", text = qLabels[i] } },
             buttons = { { binding = "button", client_input_value = BTN.RD_LOW + (i - 1) } },
@@ -126,7 +126,7 @@ local function renderSettings()
         id = 120,
         tomlId = "nw_slider",
         x = 340.0,
-        y = 392.0,
+        y = 396.0,
         animation = "v" .. tostring(CFG.volume),
         texts = { { binding = "value_txt", text = "Vol " .. tostring(CFG.volume) .. "%" } },
         buttons = {
@@ -139,7 +139,7 @@ local function renderSettings()
         id = 121,
         tomlId = "nw_segmented_button",
         x = 760.0,
-        y = 392.0,
+        y = 396.0,
         animation = "sel_" .. tostring(CFG.diffIdx),
         texts = {
             { binding = "txt_0", text = "Easy" },
